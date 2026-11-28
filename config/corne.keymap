@@ -112,10 +112,10 @@
 
         layer_7 {
             bindings = <
-&trans  &trans  &trans             &trans             &trans         &trans    &trans  &trans         &trans  &trans  &trans  &trans
-&trans  &trans  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))  &kp LA(SLASH)  &trans    &trans  &kp RA(SLASH)  &trans  &trans  &trans  &trans
-&trans  &trans  &trans             &trans             &trans         &trans    &trans  &trans         &trans  &trans  &trans  &trans
-                                   &trans             &trans         &trans    &trans  &trans         &trans
+&trans                &trans         &trans             &trans                &trans                 &trans        &trans       &trans         &trans         &trans         &trans         &trans
+&trans                &kp LA(LG(S))  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))     &kp LA(SLASH)          &trans        &trans       &kp RA(SLASH)  &kp RS(RA(O))  &kp RS(RA(H))  &kp RS(RA(C))  &kp RC(RA(NUMBER_1))
+&kp LC(LA(NUMBER_2))  &kp LA(LG(S))  &kp LS(LG(H))      &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &trans        &trans       &kp RA(RG(S))  &kp RA(RG(W))  &trans         &trans         &trans
+                                                        &trans                &trans                 &kp LG(N0)    &kp RA(RET)  &trans         &to 0
             >;
         };
     };
