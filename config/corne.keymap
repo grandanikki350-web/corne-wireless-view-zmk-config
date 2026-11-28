@@ -112,10 +112,10 @@
 
         layer_7 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans         &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &kp LA(SLASH)  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans         &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans         &trans    &trans  &trans  &trans
+&trans  &trans  &trans             &trans             &trans         &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))  &kp LA(SLASH)  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans             &trans             &trans         &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                                   &trans             &trans         &trans    &trans  &trans  &trans
             >;
         };
     };
