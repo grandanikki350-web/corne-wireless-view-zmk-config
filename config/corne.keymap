@@ -121,10 +121,10 @@
 
         layer_8 {
             bindings = <
-&kp LS(LG(NUMBER_6))   &kp C_MENU_DOWN  &kp C_MENU_RIGHT      &kp C_MENU_LEFT   &kp C_AL_CAL           &trans                 &trans  &trans         &kp RG(J)      &trans         &trans         &trans
-&kp LS(LG(SEMICOLON))  &kp C_MENU_UP    &kp C_MENU_PICK       &kp K_MENU        &to 0                  &kp C_GREEN_BUTTON     &trans  &kp RS(RG(N))  &kp RS(RG(S))  &kp RS(RG(F))  &kp RS(RG(M))  &trans
-&kp LA(LG(PERIOD))     &kp LA(LG(H))    &kp C_MEDIA_MESSAGES  &kp C_RED_BUTTON  &kp LS(LG(BACKSPACE))  &kp C_YELLOW_BUTTON    &trans  &trans         &trans         &trans         &trans         &trans
-                                                              &kp LS(LG(D))     &kp LS(LG(O))          &kp LA(LG(L))          &trans  &trans         &trans
+&kp LS(LG(NUMBER_6))   &kp C_MENU_DOWN  &kp C_MENU_RIGHT      &kp C_MENU_LEFT   &kp C_AL_CAL           &trans                 &trans          &trans         &kp RG(J)      &trans         &trans         &trans
+&kp LS(LG(SEMICOLON))  &kp C_MENU_UP    &kp C_MENU_PICK       &kp K_MENU        &to 0                  &kp C_GREEN_BUTTON     &trans          &kp RS(RG(N))  &kp RS(RG(S))  &kp RS(RG(F))  &kp RS(RG(M))  &trans
+&kp LA(LG(PERIOD))     &kp LA(LG(H))    &kp C_MEDIA_MESSAGES  &kp C_RED_BUTTON  &kp LS(LG(BACKSPACE))  &kp C_YELLOW_BUTTON    &trans          &trans         &trans         &trans         &trans         &trans
+                                                              &kp LS(LG(D))     &kp LS(LG(O))          &kp LA(LG(L))          &kp RA(RG(N7))  &trans         &trans
             >;
         };
     };
