@@ -49,7 +49,7 @@
                 <&macro_tap>,
                 <&kp LEFT>,
                 <&macro_release>,
-                <&kp GLOBE>;
+                <&kp LC(GLOBE)>;
 
             label = "NEW_MACRO6";
         };
@@ -59,11 +59,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LA(GLOBE)>,
+                <&kp LC(GLOBE)>,
                 <&macro_tap>,
                 <&kp RIGHT>,
                 <&macro_release>,
-                <&kp GLOBE>;
+                <&kp LC(GLOBE)>;
 
             label = "RIGHT";
         };
@@ -73,11 +73,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LA(GLOBE)>,
+                <&kp LC(GLOBE)>,
                 <&macro_tap>,
                 <&kp UP_ARROW>,
                 <&macro_release>,
-                <&kp GLOBE>;
+                <&kp LC(GLOBE)>;
 
             label = "TOP";
         };
@@ -87,11 +87,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LA(GLOBE)>,
+                <&kp LC(GLOBE)>,
                 <&macro_tap>,
                 <&kp DOWN>,
                 <&macro_release>,
-                <&kp GLOBE>;
+                <&kp LC(GLOBE)>;
 
             label = "BOTTOM";
         };
@@ -101,11 +101,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LA(GLOBE)>,
+                <&kp LC(GLOBE)>,
                 <&macro_tap>,
                 <&kp R>,
                 <&macro_release>,
-                <&kp GLOBE>;
+                <&kp LC(GLOBE)>;
 
             label = "PREVIOUSSIZE";
         };
@@ -121,7 +121,7 @@
                 <&macro_tap>,
                 <&kp TAB>,
                 <&macro_release>,
-                <&kp TAB>;
+                <&kp LG(SPACE)>;
 
             label = "NEW_MACRO9";
         };
