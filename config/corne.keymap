@@ -39,6 +39,92 @@
 
             label = "NEW_MACRO5";
         };
+
+        Left: new_macro6 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LC(GLOBE)>,
+                <&macro_tap>,
+                <&kp LEFT>,
+                <&macro_release>,
+                <&kp GLOBE>;
+
+            label = "NEW_MACRO6";
+        };
+
+        Right: Right {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LA(GLOBE)>,
+                <&macro_tap>,
+                <&kp RIGHT>,
+                <&macro_release>,
+                <&kp GLOBE>;
+
+            label = "RIGHT";
+        };
+
+        Top: Top {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LA(GLOBE)>,
+                <&macro_tap>,
+                <&kp UP_ARROW>,
+                <&macro_release>,
+                <&kp GLOBE>;
+
+            label = "TOP";
+        };
+
+        bottom: bottom {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LA(GLOBE)>,
+                <&macro_tap>,
+                <&kp DOWN>,
+                <&macro_release>,
+                <&kp GLOBE>;
+
+            label = "BOTTOM";
+        };
+
+        previoussize: previoussize {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LA(GLOBE)>,
+                <&macro_tap>,
+                <&kp R>,
+                <&macro_release>,
+                <&kp GLOBE>;
+
+            label = "PREVIOUSSIZE";
+        };
+
+        Bluetooth: new_macro9 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LG(SPACE)>,
+                <&macro_tap>,
+                <&kp B &kp L &kp U &kp E &kp T &kp O &kp O &kp T &kp H &kp SPACE &kp S &kp Y &kp S &kp T &kp E &kp M>,
+                <&macro_tap>,
+                <&kp TAB>,
+                <&macro_release>,
+                <&kp TAB>;
+
+            label = "NEW_MACRO9";
+        };
     };
 
     keymap {
@@ -121,10 +207,10 @@
 
         layer_8 {
             bindings = <
-&kp LS(LG(NUMBER_6))   &kp C_MENU_DOWN  &kp C_MENU_RIGHT      &kp C_MENU_LEFT   &kp C_AL_CAL           &kp LC(LS(LG(EQUAL)))    &trans          &trans         &kp RG(J)      &trans         &trans         &trans
-&kp LS(LG(SEMICOLON))  &kp C_MENU_UP    &kp C_MENU_PICK       &kp K_MENU        &to 0                  &kp C_GREEN_BUTTON       &trans          &kp RS(RG(N))  &kp RS(RG(S))  &kp RS(RG(F))  &kp RS(RG(M))  &trans
-&kp LA(LG(PERIOD))     &kp LA(LG(H))    &kp C_MEDIA_MESSAGES  &kp C_RED_BUTTON  &kp LS(LG(BACKSPACE))  &kp C_YELLOW_BUTTON      &trans          &trans         &trans         &trans         &trans         &trans
-                                                              &kp LS(LG(D))     &kp LS(LG(O))          &kp LA(LG(L))            &kp RA(RG(N7))  &trans         &trans
+&kp LS(LG(NUMBER_6))   &bottom        &previoussize         &Bluetooth        &kp C_AL_CAL           &kp LC(LS(LG(EQUAL)))    &trans          &trans         &kp RG(J)      &trans         &trans         &trans
+&kp LS(LG(SEMICOLON))  &Top           &Right                &Left             &to 0                  &kp C_GREEN_BUTTON       &trans          &kp RS(RG(N))  &kp RS(RG(S))  &kp RS(RG(F))  &kp RS(RG(M))  &trans
+&kp LA(LG(PERIOD))     &kp LA(LG(H))  &kp C_MEDIA_MESSAGES  &kp C_RED_BUTTON  &kp LS(LG(BACKSPACE))  &kp C_YELLOW_BUTTON      &trans          &trans         &trans         &trans         &trans         &trans
+                                                            &kp LS(LG(D))     &kp LS(LG(O))          &kp LA(LG(L))            &kp RA(RG(N7))  &trans         &trans
             >;
         };
     };
