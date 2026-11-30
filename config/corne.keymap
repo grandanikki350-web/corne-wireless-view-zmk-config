@@ -190,7 +190,7 @@
             label = "SIGNIN";
         };
 
-        commit: new_macro {
+        commit: new_macro13 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
@@ -203,7 +203,7 @@
                 <&macro_release>,
                 <&kp LG(F)>;
 
-            label = "NEW_MACRO";
+            label = "NEW_MACRO13";
         };
     };
 
