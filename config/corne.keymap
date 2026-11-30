@@ -189,6 +189,22 @@
 
             label = "SIGNIN";
         };
+
+        commit: new_macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LG(F)>,
+                <&macro_tap>,
+                <&kp C &kp O &kp M &kp M &kp I &kp T>,
+                <&macro_tap>,
+                <&mkp LCLK>,
+                <&macro_release>,
+                <&kp LG(F)>;
+
+            label = "NEW_MACRO";
+        };
     };
 
     keymap {
