@@ -45,11 +45,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LC(GLOBE)>,
+                <&kp GLOBE &kp LEFT_CONTROL>,
                 <&macro_tap>,
                 <&kp LEFT>,
                 <&macro_release>,
-                <&kp LC(GLOBE)>;
+                <&kp GLOBE &kp LCTRL>;
 
             label = "NEW_MACRO6";
         };
@@ -59,11 +59,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LC(GLOBE)>,
+                <&kp GLOBE &kp LCTRL>,
                 <&macro_tap>,
                 <&kp RIGHT>,
                 <&macro_release>,
-                <&kp LC(GLOBE)>;
+                <&kp GLOBE &kp LCTRL>;
 
             label = "RIGHT";
         };
@@ -73,11 +73,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LC(GLOBE)>,
+                <&kp GLOBE &kp LCTRL>,
                 <&macro_tap>,
                 <&kp UP_ARROW>,
                 <&macro_release>,
-                <&kp LC(GLOBE)>;
+                <&kp GLOBE &kp LCTRL>;
 
             label = "TOP";
         };
@@ -87,11 +87,13 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LC(GLOBE)>,
+                <&kp GLOBE>,
+                <&macro_press>,
+                <&kp LCTRL>,
                 <&macro_tap>,
                 <&kp DOWN>,
                 <&macro_release>,
-                <&kp LC(GLOBE)>;
+                <&kp GLOBE &kp LCTRL>;
 
             label = "BOTTOM";
         };
@@ -101,11 +103,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LC(GLOBE)>,
+                <&kp GLOBE &kp LCTRL>,
                 <&macro_tap>,
-                <&kp R>,
+                <&kp DOWN>,
                 <&macro_release>,
-                <&kp LC(GLOBE)>;
+                <&kp GLOBE &kp LEFT_CONTROL>;
 
             label = "PREVIOUSSIZE";
         };
@@ -151,7 +153,7 @@
                 <&macro_tap>,
                 <&kp S &kp A &kp V &kp E>,
                 <&macro_tap>,
-                <&mkp LCLK>,
+                <&kp RET>,
                 <&macro_press>,
                 <&kp LG(F)>;
 
