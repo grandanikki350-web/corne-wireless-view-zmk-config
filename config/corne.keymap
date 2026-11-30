@@ -125,6 +125,70 @@
 
             label = "NEW_MACRO9";
         };
+
+        Apply: Apply {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LG(F)>,
+                <&macro_tap>,
+                <&kp A &kp P &kp P &kp L &kp Y>,
+                <&macro_tap>,
+                <&mkp LCLK>,
+                <&macro_release>,
+                <&kp LG(F)>;
+
+            label = "APPLY";
+        };
+
+        save: save {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LG(F)>,
+                <&macro_tap>,
+                <&kp S &kp A &kp V &kp E>,
+                <&macro_tap>,
+                <&mkp LCLK>,
+                <&macro_press>,
+                <&kp LG(F)>;
+
+            label = "SAVE";
+        };
+
+        cancel: cancel {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LG(F)>,
+                <&macro_tap>,
+                <&kp C &kp A &kp N &kp C &kp E &kp L>,
+                <&macro_tap>,
+                <&mkp LCLK>,
+                <&macro_release>,
+                <&kp LG(F)>;
+
+            label = "CANCEL";
+        };
+
+        signin: signin {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LG(F)>,
+                <&macro_tap>,
+                <&kp S &kp I &kp G &kp N &kp SPACE &kp I &kp N>,
+                <&macro_tap>,
+                <&mkp LCLK>,
+                <&macro_release>,
+                <&kp LG(F)>;
+
+            label = "SIGNIN";
+        };
     };
 
     keymap {
@@ -210,7 +274,7 @@
 &kp LS(LG(NUMBER_6))   &bottom        &previoussize         &Bluetooth        &kp C_AL_CAL           &kp LC(LS(LG(EQUAL)))    &trans          &trans         &kp RG(J)      &trans         &trans         &trans
 &kp LS(LG(SEMICOLON))  &Top           &Right                &Left             &to 0                  &fullscreen              &trans          &kp RS(RG(N))  &kp RS(RG(S))  &kp RS(RG(F))  &kp RS(RG(M))  &trans
 &kp LA(LG(PERIOD))     &kp LA(LG(H))  &kp C_MEDIA_MESSAGES  &kp C_RED_BUTTON  &kp LS(LG(BACKSPACE))  &kp C_YELLOW_BUTTON      &trans          &trans         &trans         &trans         &trans         &trans
-                                                            &kp LS(LG(D))     &kp LS(LG(O))          &kp LA(LG(L))            &kp RA(RG(N7))  &trans         &trans
+                                                            &kp LS(LG(D))     &kp LS(LG(O))          &kp LA(LG(L))            &kp RA(RG(N7))  &kp B          &trans
             >;
         };
     };
