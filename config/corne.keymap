@@ -290,10 +290,10 @@
 
         layer_8 {
             bindings = <
-&kp LS(LG(NUMBER_6))   &kp LC(LS(LG(X)))  &kp LC(LS(LG(O)))  &kp LC(LS(LG(Y)))  &kp LC(LG(LEFT_BRACKET))  &kp LC(LG(EQUAL))    &kp B           &trans         &kp RG(J)      &trans         &trans         &trans
-&kp LS(LG(SEMICOLON))  &kp LC(LS(LG(W)))  &kp LC(LS(LG(E)))  &kp LC(LS(LG(R)))  &to 0                     &fullscreen          &kp RG(F)       &kp RS(RG(N))  &kp RS(RG(S))  &kp RS(RG(F))  &kp RS(RG(M))  &trans
-&kp LA(LG(PERIOD))     &previoussize      &bottom            &Top               &Left                     &Right               &bt BT_CLR_ALL  &trans         &trans         &trans         &trans         &trans
-                                                             &kp LS(LG(D))      &kp LC(LS(LG(Y)))         &kp LA(LG(L))        &kp RA(RG(N7))  &to 0          &trans
+&kp LS(LG(NUMBER_6))   &kp LC(LS(LG(X)))  &kp LC(LS(LG(O)))  &kp LC(LS(LG(Y)))     &kp LC(LG(LEFT_BRACKET))  &kp LC(LG(EQUAL))    &kp RC(RS(RG(DOUBLE_QUOTES)))  &kp RC(RS(RG(K)))     &kp RG(J)              &mt (RG(M)) RC(F)         &kp RC(T)             &trans
+&kp LS(LG(SEMICOLON))  &kp LC(LS(LG(W)))  &kp LC(LS(LG(E)))  &kp LC(LS(LG(R)))     &to 0                     &fullscreen          &kp RG(F)                      &kp RS(RG(N))         &kp RS(RG(S))          &kp RS(RG(F))             &kp RS(RG(M))         &kp RA(LEFT)
+&kp LA(LG(PERIOD))     &kp LC(R)          &kp LC(LG(DOWN))   &kp LC(LG(UP_ARROW))  &kp LC(LG(LEFT_ARROW))    &kp LC(LG(RIGHT))    &bt BT_CLR_ALL                 &kp RC(RS(RG(LEFT)))  &kp RC(RS(RG(RIGHT)))  &kp RC(RS(RG(UP_ARROW)))  &kp RC(RS(RG(DOWN)))  &trans
+                                                             &kp LS(LG(D))         &kp LC(LS(LG(Y)))         &kp LA(LG(L))        &kp RC(RS(RG(G)))              &to 0                 &kp RC(RS(RG(N)))
             >;
         };
     };
