@@ -273,7 +273,7 @@
         layer_5 {
             bindings = <
 &kp TAB        &kp P         &kp O    &kp I      &kp U     &kp Y              &kp T    &kp R                &kp E  &kp W  &kp Q  &mt DOUBLE_QUOTES PERIOD
-&kp APOS       &kp CLCK      &kp L    &kp K      &kp J     &kp H              &kp G    &kp F                &kp D  &kp S  &kp A  &kp EXCLAMATION
+&to 1          &kp CLCK      &kp L    &kp K      &kp J     &kp H              &kp G    &kp F                &kp D  &kp S  &kp A  &kp EXCLAMATION
 &kp LG(SPACE)  &kp QUESTION  &kp DOT  &kp COMMA  &kp M     &kp N              &kp B    &kp V                &kp C  &kp X  &kp Z  &to 3
                                       &to 0      &kp BSPC  &mt ENTER SPACE    &kp ESC  &mt BACKSPACE SPACE  &to 0
             >;
@@ -290,7 +290,7 @@
 
         layer_8 {
             bindings = <
-&kp LS(LG(NUMBER_6))   &kp LC(LS(LG(X)))  &kp LC(LS(LG(O)))  &Bluetooth         &kp LC(LG(LEFT_BRACKET))  &kp LC(LG(EQUAL))    &trans          &trans         &kp RG(J)      &trans         &trans         &trans
+&kp LS(LG(NUMBER_6))   &kp LC(LS(LG(X)))  &kp LC(LS(LG(O)))  &kp LC(LS(LG(Y)))  &kp LC(LG(LEFT_BRACKET))  &kp LC(LG(EQUAL))    &trans          &trans         &kp RG(J)      &trans         &trans         &trans
 &kp LS(LG(SEMICOLON))  &kp LC(LS(LG(W)))  &kp LC(LS(LG(E)))  &kp LC(LS(LG(R)))  &to 0                     &fullscreen          &kp B           &kp RS(RG(N))  &kp RS(RG(S))  &kp RS(RG(F))  &kp RS(RG(M))  &trans
 &kp LA(LG(PERIOD))     &previoussize      &bottom            &Top               &Left                     &Right               &bt BT_CLR_ALL  &trans         &trans         &trans         &trans         &trans
                                                              &kp LS(LG(D))      &kp LC(LS(LG(Y)))         &kp LA(LG(L))        &kp RA(RG(N7))  &to 0          &trans
