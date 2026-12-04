@@ -129,10 +129,10 @@
 
         layer_7 {
             bindings = <
-&kp N8                &kp N7                 &kp LC(LS(LG(A)))  &kp DOWN              &kp UP_ARROW           &kp MINUS         &kp RS(RG(D))  &kp RA(RG(F))      &kp RA(RG(NUMBER_1))  &kp RA(RG(NUMBER_4))  &kp RA(RG(S))  &kp RS(RG(F))
-&kp N9                &kp LC(LS(AMPERSAND))  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))     &kp LA(SLASH)          &to 7             &kp RG(L)      &kp RA(SLASH)      &kp RS(RA(O))         &kp RS(RA(H))         &kp RS(RA(C))  &kp RC(RA(NUMBER_1))
-&kp LC(LA(NUMBER_2))  &to 0                  &kp LS(LG(H))      &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &kp UNDERSCORE    &kp RG(ENTER)  &kp RA(RG(S))      &kp RA(RG(W))         &kp RS(RG(U))         &kp RS(RA(Z))  &kp RG(F)
-                                                                &kp LEFT_ARROW        &kp RIGHT              &kp LG(N0)        &kp RA(RET)    &kp RG(BACKSPACE)  &to 0
+&kp N8        &kp N7                 &kp LC(LS(LG(A)))  &kp DOWN              &kp UP_ARROW           &kp MINUS         &kp RS(RG(D))  &kp RA(RG(F))      &kp RA(RG(NUMBER_1))  &kp RA(RG(NUMBER_4))  &kp RA(RG(S))  &kp RS(RG(F))
+&kp N9        &kp LC(LS(AMPERSAND))  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))     &kp LA(SLASH)          &to 7             &kp RG(L)      &kp RA(SLASH)      &kp RS(RA(O))         &kp RS(RA(H))         &kp RS(RA(C))  &kp RC(RA(NUMBER_1))
+&kp NUMBER_0  &to 0                  &kp LS(LG(H))      &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &kp UNDERSCORE    &kp RG(ENTER)  &kp RA(RG(S))      &kp RA(RG(W))         &kp RS(RG(U))         &kp RS(RA(Z))  &kp RG(F)
+                                                        &kp LEFT_ARROW        &kp RIGHT              &kp LG(N0)        &kp RA(RET)    &kp RG(BACKSPACE)  &to 0
             >;
         };
 
