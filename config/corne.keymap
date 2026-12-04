@@ -147,7 +147,7 @@
 
         layer_10 {
             bindings = <
-&trans  &kp LC(LS(E))  &kp LC(LS(Y))  &kp LS(LG(A))      &trans             &trans               &trans  &trans    &trans     &trans     &trans     &trans
+&trans  &kp LC(LS(E))  &kp LC(LS(Y))  &kp LS(LG(A))      &kp LC(LG(K))      &trans               &trans  &trans    &trans     &trans     &trans     &trans
 &trans  &kp LC(LS(H))  &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))  &trans               &trans  &kp RALT  &kp RCTRL  &kp RSHFT  &kp GLOBE  &trans
 &trans  &trans         &trans         &trans             &trans             &trans               &trans  &trans    &trans     &trans     &trans     &trans
                                       &to 0              &kp LC(LS(LG(N)))  &kp LC(LS(LG(G)))    &trans  &trans    &to 0
