@@ -29,7 +29,7 @@
 
         command {
             bindings = <&sk LGUI>;
-            key-positions = <38 16>;
+            key-positions = <16 28>;
             layers = <0>;
             slow-release;
         };
@@ -67,6 +67,20 @@
             key-positions = <8 9>;
             layers = <1>;
             slow-release;
+        };
+
+        space {
+            bindings = <&kp SPACE>;
+            key-positions = <16 17>;
+            layers = <0>;
+            slow-release;
+        };
+
+        backspace {
+            bindings = <&kp BACKSPACE>;
+            key-positions = <14 13>;
+            slow-release;
+            layers = <0>;
         };
     };
 
@@ -214,10 +228,10 @@
 
         layer_9 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans  &trans
+&trans  &trans  &trans         &trans                &trans                &trans        &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &kp C_AL_LOCK  &kp C_VOLUME_UP       &kp C_VOLUME_DOWN     &kp C_MUTE    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans         &kp C_BRIGHTNESS_INC  &kp C_BRIGHTNESS_DEC  &kp C_PP      &trans  &trans  &trans  &trans  &trans  &trans
+                               &to 0                 &to 7                 &trans        &trans  &trans  &trans
             >;
         };
     };
