@@ -208,9 +208,9 @@
 
         layer_5 {
             bindings = <
-&to 7  &kp P           &kp O    &kp I      &kp U     &kp Y              &kp T    &kp R                &kp E  &kp W  &kp Q  &mt DOUBLE_QUOTES PERIOD
+&to 6  &kp P           &kp O    &kp I      &kp U     &kp Y              &kp T    &kp R                &kp E  &kp W  &kp Q  &mt DOUBLE_QUOTES PERIOD
 &to 1  &mt LSHFT CAPS  &kp L    &kp K      &kp J     &kp H              &kp G    &kp F                &kp D  &kp S  &kp A  &kp EXCLAMATION
-&to 8  &kp QUESTION    &kp DOT  &kp COMMA  &kp M     &kp N              &kp B    &kp V                &kp C  &kp X  &kp Z  &to 3
+&to 7  &kp QUESTION    &kp DOT  &kp COMMA  &kp M     &kp N              &kp B    &kp V                &kp C  &kp X  &kp Z  &to 3
                                 &to 0      &kp BSPC  &mt ENTER SPACE    &kp ESC  &mt BACKSPACE SPACE  &to 0
             >;
         };
@@ -218,7 +218,7 @@
         layer_7 {
             bindings = <
 &kp N8        &kp N7                 &kp LC(LS(T))      &kp DOWN              &kp UP_ARROW           &kp MINUS         &kp RS(RG(D))  &kp RA(RG(F))      &kp RA(RG(NUMBER_1))  &kp RA(RG(NUMBER_4))  &kp RA(RG(S))  &kp RS(RG(F))
-&kp N9        &kp LC(LS(AMPERSAND))  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))     &kp LA(SLASH)          &to 6             &kp RG(L)      &kp LC(LS(LG(P)))  &kp RS(RA(O))         &kp RS(RA(H))         &kp RS(RA(C))  &kp RC(RA(NUMBER_1))
+&kp N9        &kp LC(LS(AMPERSAND))  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))     &kp LA(SLASH)          &to 8             &kp RG(L)      &kp LC(LS(LG(P)))  &kp RS(RA(O))         &kp RS(RA(H))         &kp RS(RA(C))  &kp RC(RA(NUMBER_1))
 &kp NUMBER_0  &to 0                  &kp LS(LG(H))      &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &kp UNDERSCORE    &kp RG(ENTER)  &kp RA(RG(S))      &kp RA(RG(W))         &kp RS(RG(U))         &kp RS(RA(Z))  &kp RG(F)
                                                         &kp LEFT_ARROW        &kp RIGHT              &kp LG(N0)        &kp RA(RET)    &kp RG(BACKSPACE)  &to 0
             >;
@@ -237,7 +237,7 @@
             bindings = <
 &new_behavior2         &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &kp LC(LG(K))      &to 6                &trans  &trans    &trans     &trans     &trans     &trans
 &new_behavior2         &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))  &to 5                &trans  &kp RALT  &kp RCTRL  &kp RSHFT  &kp GLOBE  &trans
-&kp LS(LG(SEMICOLON))  &kp LC(LS(LG(A)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))      &to 8                &trans  &trans    &trans     &trans     &trans     &trans
+&kp LS(LG(SEMICOLON))  &kp LC(LS(LG(A)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))      &to 1                &trans  &trans    &trans     &trans     &trans     &trans
                                                          &to 0              &kp LC(LS(LG(N)))  &kp LC(LS(LG(G)))    &trans  &trans    &to 0
             >;
         };
@@ -245,7 +245,7 @@
         layer_9 {
             bindings = <
 &kp LA(LS(Y))  &kp LA(LS(D))      &kp LC(LS(G))  &kp LA(LS(M))         &kp LC(LS(E))         &kp LC(J)     &trans  &trans  &trans  &trans  &trans  &trans
-&trans         &kp LC(LS(LG(A)))  &kp C_AL_LOCK  &kp C_VOLUME_UP       &kp C_VOLUME_DOWN     &kp C_MUTE    &trans  &trans  &trans  &trans  &trans  &trans
+&kp LS(LG(A))  &kp LC(LS(LG(A)))  &kp C_AL_LOCK  &kp C_VOLUME_UP       &kp C_VOLUME_DOWN     &kp C_MUTE    &trans  &trans  &trans  &trans  &trans  &trans
 &trans         &trans             &trans         &kp C_BRIGHTNESS_INC  &kp C_BRIGHTNESS_DEC  &kp C_PP      &trans  &trans  &trans  &trans  &trans  &trans
                                                  &to 0                 &to 7                 &trans        &trans  &trans  &trans
             >;
