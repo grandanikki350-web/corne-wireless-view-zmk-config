@@ -137,6 +137,13 @@
             #binding-cells = <0>;
             bindings = <&kp LC(LS(X))>, <&kp LC(LS(B))>;
         };
+
+        new_behavior2: new_behavior2 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "NEW_BEHAVIOR2";
+            #binding-cells = <0>;
+            bindings = <&kp LC(LS(A))>, <&kp LC(LS(Q))>;
+        };
     };
 
     keymap {
@@ -228,8 +235,8 @@
 
         layer_10 {
             bindings = <
-&new_behavior          &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &kp LC(LG(K))      &to 6                &trans  &trans    &trans     &trans     &trans     &trans
-&kp LC(LS(A))          &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))  &to 5                &trans  &kp RALT  &kp RCTRL  &kp RSHFT  &kp GLOBE  &trans
+&new_behavior2         &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &kp LC(LG(K))      &to 6                &trans  &trans    &trans     &trans     &trans     &trans
+&new_behavior2         &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))  &to 5                &trans  &kp RALT  &kp RCTRL  &kp RSHFT  &kp GLOBE  &trans
 &kp LS(LG(SEMICOLON))  &kp LC(LS(LG(A)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))      &to 8                &trans  &trans    &trans     &trans     &trans     &trans
                                                          &to 0              &kp LC(LS(LG(N)))  &kp LC(LS(LG(G)))    &trans  &trans    &to 0
             >;
