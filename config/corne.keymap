@@ -14,42 +14,42 @@
         compatible = "zmk,combos";
 
         lshift {
-            bindings = <&sk LSHIFT>;
+            bindings = <&kt LSHIFT>;
             key-positions = <3 2>;
             layers = <0>;
             slow-release;
         };
 
         rshift {
-            bindings = <&sk RSHFT>;
+            bindings = <&kt RSHFT>;
             key-positions = <8 9>;
             layers = <0>;
             slow-release;
         };
 
         command {
-            bindings = <&sk LGUI>;
+            bindings = <&kt LGUI>;
             key-positions = <16 28>;
             layers = <0>;
             slow-release;
         };
 
         rgui {
-            bindings = <&sk RGUI>;
-            key-positions = <19 39>;
+            bindings = <&kt RGUI>;
+            key-positions = <8 20>;
             layers = <0>;
             slow-release;
         };
 
         lcaps {
-            bindings = <&kp CAPS>;
+            bindings = <&kt CAPS>;
             key-positions = <1 13>;
             layers = <0>;
             slow-release;
         };
 
         caps {
-            bindings = <&kp CAPS>;
+            bindings = <&kt CAPS>;
             key-positions = <19 20>;
             layers = <0>;
             slow-release;
@@ -131,13 +131,6 @@
     };
 
     behaviors {
-        new_behavior: new_behavior {
-            compatible = "zmk,behavior-tap-dance";
-            label = "NEW_BEHAVIOR";
-            #binding-cells = <0>;
-            bindings = <&kp LC(LS(X))>, <&kp LC(LS(B))>;
-        };
-
         new_behavior2: new_behavior2 {
             compatible = "zmk,behavior-tap-dance";
             label = "NEW_BEHAVIOR2";
@@ -235,9 +228,9 @@
 
         layer_10 {
             bindings = <
-&to 1                  &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &kp LC(LG(K))      &to 6                &trans  &trans    &trans     &trans     &trans     &trans
-&new_behavior2         &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))  &kp LC(LS(B))        &trans  &kp RALT  &kp RCTRL  &kp RSHFT  &kp GLOBE  &trans
-&kp LS(LG(SEMICOLON))  &kp LC(LS(LG(A)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))      &kp LC(LS(X))        &trans  &trans    &trans     &trans     &trans     &trans
+&none                  &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &kp LC(LG(K))      &to 6                &trans  &trans    &trans     &trans     &trans     &trans
+&new_behavior2         &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))  &to 5                &trans  &kp RALT  &kp RCTRL  &kp RSHFT  &kp GLOBE  &trans
+&kp LS(LG(SEMICOLON))  &kp LC(LS(LG(A)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))      &to 1                &trans  &trans    &trans     &trans     &trans     &trans
                                                          &to 0              &kp LC(LS(LG(N)))  &kp LC(LS(LG(G)))    &trans  &trans    &to 0
             >;
         };
