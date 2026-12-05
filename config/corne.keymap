@@ -144,6 +144,13 @@
             #binding-cells = <0>;
             bindings = <&kp LC(LS(A))>, <&kp LC(LS(Q))>;
         };
+
+        new_behavior: new_behavior {
+            compatible = "zmk,behavior-tap-dance";
+            label = "NEW_BEHAVIOR";
+            #binding-cells = <0>;
+            bindings = <&kp LC(LS(X))>, <&kp LC(LS(B))>;
+        };
     };
 
     keymap {
