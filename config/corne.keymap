@@ -246,7 +246,7 @@
             bindings = <
 &kp LA(LS(Y))  &kp LA(LS(D))      &kp LC(LS(G))  &kp LA(LS(M))         &kp LC(LS(E))         &kp LC(J)     &trans  &trans  &trans  &trans  &trans  &trans
 &kp LS(LG(A))  &kp LC(LS(LG(A)))  &kp C_AL_LOCK  &kp C_VOLUME_UP       &kp C_VOLUME_DOWN     &kp C_MUTE    &trans  &trans  &trans  &trans  &trans  &trans
-&trans         &trans             &trans         &kp C_BRIGHTNESS_INC  &kp C_BRIGHTNESS_DEC  &kp C_PP      &trans  &trans  &trans  &trans  &trans  &trans
+&trans         &trans             &kp LG(R)      &kp C_BRIGHTNESS_INC  &kp C_BRIGHTNESS_DEC  &kp C_PP      &trans  &trans  &trans  &trans  &trans  &trans
                                                  &to 0                 &to 7                 &trans        &trans  &trans  &trans
             >;
         };
