@@ -96,6 +96,13 @@
             layers = <0>;
             slow-release;
         };
+
+        tolayer1 {
+            bindings = <&to 1>;
+            key-positions = <15 14>;
+            layers = <0>;
+            slow-release;
+        };
     };
 
     macros {
