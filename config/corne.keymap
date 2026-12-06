@@ -103,6 +103,13 @@
             layers = <0>;
             slow-release;
         };
+
+        minus {
+            bindings = <&kp MINUS>;
+            key-positions = <14 15>;
+            layers = <1>;
+            slow-release;
+        };
     };
 
     macros {
