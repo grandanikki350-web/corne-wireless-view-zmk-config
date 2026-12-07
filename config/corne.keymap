@@ -274,7 +274,7 @@
             bindings = <
 &kp LC(T)      &kp C_REWIND       &kp C_FAST_FORWARD  &kp LA(LS(M))         &kp LA(LS(E))         &kp LC(J)     &trans  &trans  &trans  &trans  &trans  &trans
 &kp LS(LG(A))  &kp LC(LS(LG(A)))  &kp C_AL_LOCK       &kp C_VOLUME_UP       &kp C_VOLUME_DOWN     &kp C_MUTE    &trans  &trans  &trans  &trans  &trans  &trans
-&kp LC(LG(U))  &kp LG(W)          &kp LG(R)           &kp C_BRIGHTNESS_INC  &kp C_BRIGHTNESS_DEC  &kp C_PP      &trans  &trans  &trans  &trans  &trans  &trans
+&kp LC(LG(U))  &kp LC(C)          &kp LG(R)           &kp C_BRIGHTNESS_INC  &kp C_BRIGHTNESS_DEC  &kp C_PP      &trans  &trans  &trans  &trans  &trans  &trans
                                                       &to 0                 &to 7                 &to 3         &trans  &trans  &trans
             >;
         };
