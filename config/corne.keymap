@@ -41,13 +41,6 @@
             slow-release;
         };
 
-        lcaps {
-            bindings = <&kt CAPS>;
-            key-positions = <1 13>;
-            layers = <0>;
-            slow-release;
-        };
-
         caps {
             bindings = <&kt CAPS>;
             key-positions = <19 20>;
@@ -120,7 +113,7 @@
 
         tolayer9 {
             bindings = <&to 9>;
-            key-positions = <13 1>;
+            key-positions = <16 4>;
             layers = <0>;
             slow-release;
         };
