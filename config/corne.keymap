@@ -117,6 +117,11 @@
             layers = <1>;
             slow-release;
         };
+
+        tolayer9 {
+            bindings = <&to 9>;
+            key-positions = <13 1>;
+        };
     };
 
     macros {
