@@ -41,13 +41,6 @@
             slow-release;
         };
 
-        caps {
-            bindings = <&kt CAPS>;
-            key-positions = <19 20>;
-            layers = <0>;
-            slow-release;
-        };
-
         command2layer {
             bindings = <&kt RGUI>;
             key-positions = <20 19>;
@@ -97,20 +90,6 @@
             slow-release;
         };
 
-        minus {
-            bindings = <&kp MINUS>;
-            key-positions = <14 15>;
-            layers = <1>;
-            slow-release;
-        };
-
-        lshiftlowerlayer {
-            bindings = <&kt LSHFT>;
-            key-positions = <2 3>;
-            layers = <1>;
-            slow-release;
-        };
-
         tolayer9 {
             bindings = <&to 9>;
             key-positions = <16 4>;
@@ -121,6 +100,11 @@
         tolayer10 {
             bindings = <&to 10>;
             key-positions = <17 5>;
+        };
+
+        righttolayer6 {
+            bindings = <&to 6>;
+            key-positions = <19 20>;
         };
     };
 
