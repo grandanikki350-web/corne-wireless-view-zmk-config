@@ -293,7 +293,7 @@
 &trans  &kp LC(LS(LG(DOWN)))  &kp LC(LS(LG(UP_ARROW)))  &kp LC(LS(LG(LEFT)))  &kp LC(LS(LG(RIGHT)))  &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))      &kp LC(LG(RIGHT))      &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans                &kp LC(R)                 &kp LC(T)             &kp LC(F)              &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                                                        &trans                &trans                 &trans    &trans  &trans  &trans
+                                                        &to 0                 &trans                 &trans    &trans  &trans  &trans
             >;
         };
     };
