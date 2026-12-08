@@ -286,10 +286,10 @@
 
         layer_11 {
             bindings = <
-&kp N0         &kp N9        &kp N8        &kp N7        &kp NUMBER_6      &kp MINUS    &trans  &trans  &trans  &trans  &trans  &trans
-&kp LC(LG(M))  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4      &kp N5       &trans  &trans  &trans  &trans  &trans  &trans
-&trans         &trans        &trans        &trans        &trans            &kp UNDER    &trans  &trans  &trans  &trans  &trans  &trans
-                                           &to 0         &sk LEFT_CONTROL  &sk LSHFT    &trans  &trans  &trans
+&kp N0         &kp N9        &kp N8        &kp N7        &kp NUMBER_6      &kp MINUS        &trans  &trans  &trans  &trans  &trans  &trans
+&kp LC(LG(M))  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4      &mt LG(N5) N5    &trans  &trans  &trans  &trans  &trans  &trans
+&trans         &trans        &trans        &trans        &trans            &kp UNDER        &trans  &trans  &trans  &trans  &trans  &trans
+                                           &to 0         &sk LEFT_CONTROL  &sk LSHFT        &trans  &trans  &trans
             >;
         };
 
