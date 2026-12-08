@@ -105,6 +105,15 @@
         righttolayer6 {
             bindings = <&to 6>;
             key-positions = <19 20>;
+            slow-release;
+            layers = <0>;
+        };
+
+        optionlayer2 {
+            bindings = <&kt LALT>;
+            key-positions = <15 3>;
+            layers = <2>;
+            slow-release;
         };
     };
 
