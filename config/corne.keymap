@@ -247,7 +247,7 @@
             bindings = <
 &kp LC(LS(G))  &kp LC(LG(T))          &kp LC(LS(T))      &kp DOWN              &kp UP_ARROW           &kp LS(LG(BACKSPACE))    &kp RS(RG(D))  &kp RA(RG(F))      &kp RA(RG(NUMBER_1))  &kp RA(RG(NUMBER_4))  &kp RA(RG(S))  &kp RS(RG(F))
 &kp LA(LS(Y))  &kp LC(LS(AMPERSAND))  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))     &kp LA(SLASH)          &to 8                    &kp RG(L)      &kp LC(LS(LG(P)))  &kp RS(RA(O))         &kp RS(RA(H))         &kp RS(RA(C))  &kp RC(RA(NUMBER_1))
-&kp LA(LS(D))  &to 0                  &kp LS(LG(H))      &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &kp UNDERSCORE           &kp RG(ENTER)  &kp RA(RG(S))      &kp RA(RG(W))         &kp RS(RG(U))         &kp RS(RA(Z))  &kp RG(F)
+&kp LA(LS(D))  &to 0                  &kp LS(LG(H))      &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &kp LC(RET)              &kp RG(ENTER)  &kp RA(RG(S))      &kp RA(RG(W))         &kp RS(RG(U))         &kp RS(RA(Z))  &kp RG(F)
                                                          &kp LEFT_ARROW        &kp RIGHT              &kp LG(N0)               &kp RA(RET)    &kp RG(BACKSPACE)  &to 0
             >;
         };
