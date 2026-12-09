@@ -116,6 +116,13 @@
             layers = <2>;
             slow-release;
         };
+
+        rightlayerone {
+            bindings = <&to 1>;
+            key-positions = <21 20>;
+            layers = <0>;
+            slow-release;
+        };
     };
 
     macros {
@@ -185,10 +192,10 @@
 
             display-name = "Base";
             bindings = <
-&to 3  &kp Q  &kp W  &kp E  &kp R  &kp T    &kp Y  &kp U  &kp I  &kp O  &kp P  &to 3
-&to 5  &kp A  &kp S  &kp D  &kp F  &kp G    &kp H  &kp J  &kp K  &kp L  &sl 4  &to 4
-&to 4  &kp Z  &kp X  &kp C  &kp V  &kp B    &kp N  &kp M  &to 8  &to 7  &to 6  &to 5
-                     &sl 4  &to 2  &to 6    &to 6  &to 2  &to 6
+&to 3  &kp Q  &kp W  &kp E  &kp R  &kp T    &kp Y  &kp U  &kp I   &kp O  &kp P  &to 3
+&to 5  &kp A  &kp S  &kp D  &kp F  &kp G    &kp H  &kp J  &kp K   &kp L  &sl 4  &to 4
+&to 4  &kp Z  &kp X  &kp C  &kp V  &kp B    &kp N  &kp M  &to 10  &to 9  &to 7  &to 5
+                     &sl 4  &to 2  &to 6    &to 6  &to 2  &to 8
             >;
         };
 
