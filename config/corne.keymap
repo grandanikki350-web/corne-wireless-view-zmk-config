@@ -224,10 +224,10 @@
 
             display-name = "Raise";
             bindings = <
-&new_macro2           &kp ESCAPE             &kp AT               &kp HASH          &kp LG(SPACE)       &to 0                  &to 0                &kp RG(SPACE)       &kp TAB             &kp RC(S)            &kp ESC               &new_macro2
-&fullscreen           &mmv (MOVE_X(-600))    &mmv (MOVE_Y(-600))  &mmv MOVE_Y(600)  &mmv MOVE_X(600)    &mt COLON SEMICOLON    &mt COLON SEMICOLON  &mmv MOVE_X(600)    &mmv MOVE_Y(600)    &mmv (MOVE_Y(-600))  &mmv (MOVE_X(-600))   &fullscreen
-&kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &msc SCRL_RIGHT      &msc SCRL_LEFT    &msc (MOVE_Y(-20))  &msc MOVE_Y(20)        &msc MOVE_Y(20)      &msc (MOVE_Y(-20))  &msc (MOVE_Y(-20))  &msc MOVE_X(20)      &kp RG(LEFT_BRACKET)  &kp RG(RIGHT_BRACKET)
-                                                                  &mkp RCLK         &mkp MCLK           &mkp LCLK              &mkp LCLK            &mkp MCLK           &mkp RCLK
+&new_macro2           &kp ESCAPE             &kp AT               &kp HASH          &kp LG(SPACE)        &to 0                  &to 0                &kp RG(SPACE)        &kp TAB             &kp RC(S)            &kp ESC               &new_macro2
+&fullscreen           &mmv MOVE_X(600)       &mmv (MOVE_Y(-600))  &mmv MOVE_Y(600)  &mmv (MOVE_X(-600))  &mt COLON SEMICOLON    &mt COLON SEMICOLON  &mmv (MOVE_X(-600))  &mmv MOVE_Y(600)    &mmv (MOVE_Y(-600))  &mmv MOVE_X(600)      &fullscreen
+&kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &msc SCRL_RIGHT      &msc SCRL_LEFT    &msc (MOVE_Y(-20))   &msc MOVE_Y(20)        &msc MOVE_Y(20)      &msc (MOVE_Y(-20))   &msc (MOVE_Y(-20))  &msc MOVE_X(20)      &kp RG(LEFT_BRACKET)  &kp RG(RIGHT_BRACKET)
+                                                                  &mkp RCLK         &mkp MCLK            &mkp LCLK              &mkp LCLK            &mkp MCLK            &mkp RCLK
             >;
         };
 
