@@ -1,0 +1,16 @@
+#include <dt-bindings/zmk/matrix_transform.h>
+#include "<keyboard>-layouts.dtsi" // Or copy the matrix_transform & physical_layout from your <keyboard>.dtsi
+
+/ {
+    chosen {
+        zmk,kscan = &mock_kscan;
+        zmk,physical-layout = &default_layout; // Must match your keyboard's physical layout node
+    };
+
+    mock_kscan: mock_kscan_0 {
+        compatible = "zmk,kscan-mock";
+        columns = <0>;
+        rows = <0>;
+        events = <0>;
+    };
+};
