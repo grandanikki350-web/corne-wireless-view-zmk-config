@@ -1,0 +1,15 @@
+include:
+  # 1. USB Dongle (Central + ZMK Studio)
+  - board: nice_nano_v2 # Replace with your dongle board (e.g., seeeduino_xiao_ble)
+    shield: <keyboard>_dongle
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_USB=y
+
+  # 2. Right Half (Peripheral)
+  - board: nice_nano_v2 # Replace with your right half's controller
+    shield: <keyboard>_right
+    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+
+  # 3. Settings Reset (for clearing old pairings)
+  - board: nice_nano_v2
+    shield: settings_reset
