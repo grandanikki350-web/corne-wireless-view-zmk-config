@@ -227,10 +227,10 @@
 
         layer_3 {
             bindings = <
-&to 0              &mt (LA(LS(LG(W)))) LG(X)  &kp LC(LS(W))              &kp LS(LG(Z))          &kp LG(Z)                  &msc MOVE_Y(15)         &msc MOVE_Y(15)     &kp RA(RS(M))  &kp RG(RIGHT_BRACKET)  &msc SCRL_RIGHT  &mt (RS(RG(T))) RA(RG(T))  &mkp LCLK
-&kp LA(LS(LG(S)))  &kp LG(RIGHT_BRACE)        &kp LA(LG(PIPE))           &kp LG(PIPE)           &kp LG(LEFT_BRACE)         &msc (MOVE_Y(-15))      &msc (MOVE_Y(-15))  &kp C_VOL_DN   &kp C_VOLUME_UP        &kp RA(RG(ESC))  &kp C_AL_LOCK              &mt (RG(Q)) RG(T)
-&fullscreen        &mt (LA(LS(LG(V)))) LG(V)  &mt (LS(LG(W))) LS(LG(T))  &kp LG(DOUBLE_QUOTES)  &kp LG(EQUAL)              &kp LG(SINGLE_QUOTE)    &kp RG(SQT)         &kp RG(EQUAL)  &kp RG(DOUBLE_QUOTES)  &kp RG(R)        &kp RS(RG(L))              &kp RS(RG(U))
-                                                                         &kp LA(LG(E))          &mt (LS(LG(N))) LA(LG(N))  &mt (LALT) LG(N)        &kp RG(PLUS)        &kp RG(MINUS)  &to 0
+&to 0              &mt (LA(LS(LG(W)))) LG(X)  &kp LC(LS(W))              &kp LS(LG(Z))          &kp LG(Z)                  &msc MOVE_Y(15)         &msc MOVE_Y(15)     &kp RG(Z)                  &kp RS(RG(Z))          &kp RC(RS(W))              &mt (RA(RS(RG(W)))) RG(X)  &to 0
+&kp LA(LS(LG(S)))  &kp LG(RIGHT_BRACE)        &kp LA(LG(PIPE))           &kp LG(PIPE)           &kp LG(LEFT_BRACE)         &msc (MOVE_Y(-15))      &msc (MOVE_Y(-15))  &kp RG(LEFT_BRACE)         &kp RG(PIPE)           &kp RA(RG(PIPE))           &kp RG(RIGHT_BRACE)        &kp RA(RS(RG(S)))
+&fullscreen        &mt (LA(LS(LG(V)))) LG(V)  &mt (LS(LG(W))) LS(LG(T))  &kp LG(DOUBLE_QUOTES)  &kp LG(EQUAL)              &kp LG(SINGLE_QUOTE)    &kp RG(SQT)         &kp RG(EQUAL)              &kp RG(DOUBLE_QUOTES)  &mt (RS(RG(W))) RS(RG(T))  &mt (RA(RS(RG(V)))) RG(V)  &fullscreen
+                                                                         &kp LA(LG(E))          &mt (LS(LG(N))) LA(LG(N))  &mt (LALT) LG(N)        &mt (RALT) RG(N)    &mt (RS(RG(N))) RA(RG(N))  &kp RA(RG(E))
             >;
         };
 
@@ -263,10 +263,10 @@
 
         layer_7 {
             bindings = <
-&to 1           &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &kp LC(LS(K))      &to 6                &trans  &trans    &trans     &trans     &trans     &trans
-&new_behavior2  &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))  &kp LC(LS(X))        &trans  &kp RALT  &kp RCTRL  &kp RSHFT  &kp GLOBE  &trans
-&kp LC(LG(T))   &kp LC(LS(LG(K)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))      &kp LC(LS(B))        &trans  &trans    &trans     &trans     &trans     &trans
-                                                  &to 0              &kp LC(LS(LG(N)))  &kp LC(LS(LG(G)))    &trans  &trans    &to 0
+&to 1           &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &kp LC(LS(K))      &to 6                &to 6          &kp RC(RS(K))      &kp RS(RG(A))      &kp RC(RS(Y))  &kp RC(RS(E))      &to 1
+&new_behavior2  &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))  &kp LC(LS(X))        &kp RC(RS(X))  &kp RC(RS(RG(P)))  &kp RC(RS(RG(U)))  &kp RC(RS(F))  &kp RC(RS(H))      &new_behavior2
+&kp LC(LG(T))   &kp LC(LS(LG(K)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))      &kp LC(LS(B))        &kp RC(RS(B))  &kp RS(RA(O))      &kp RS(RA(C))      &kp RS(RA(H))  &kp RC(RS(RG(K)))  &kp RC(RG(T))
+                                                  &to 0              &kp LC(LS(LG(N)))  &kp LC(LS(LG(G)))    &kp G          &kp N              &to 0
             >;
         };
 
@@ -281,10 +281,10 @@
 
         layer_9 {
             bindings = <
-&kp BACKSPACE  &kp N0        &kp N9        &kp N8        &kp N7           &kp NUMBER_6     &trans  &trans  &trans  &trans  &trans  &trans
-&kp LC(LG(M))  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4     &mt LG(N5) N5    &trans  &trans  &trans  &trans  &trans  &trans
-&kt LCTRL      &kt LSHFT     &kp MINUS     &kt LALT      &kt LGUI         &kt GLOBE        &trans  &trans  &trans  &trans  &trans  &trans
-                                           &kp LEFT      &kp RIGHT_ARROW  &to 0            &trans  &trans  &trans
+&kp BACKSPACE  &kp N5     &kp N6     &kp N7    &kp N8           &kp N9       &kp N9     &kp N8        &kp N7        &kp N6        &kp N5        &kp BSPC
+&kp LC(LG(M))  &kp N4     &kp N3     &kp N2    &kp N1           &kp N0       &kp N0     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp RC(RG(M))
+&sk LCTRL      &sk LSHFT  &kp MINUS  &sk LALT  &sk LGUI         &sk GLOBE    &sk GLOBE  &sk RGUI      &sk RALT      &kp MINUS     &sk RSHFT     &sk RCTRL
+                                     &kp LEFT  &kp RIGHT_ARROW  &to 0        &kp LEFT   &kp RIGHT     &to 0
             >;
         };
 
