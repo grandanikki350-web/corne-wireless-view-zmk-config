@@ -10,8 +10,7 @@
 #   - board: bdn9_rev2
 #   - board: nice_nano_v2
 #     shield: reviung41
-#    - board:  nrf52840_mdk_usb_dongle---
-#    shield: corne_dongle
+
 include:
   - board: nrf52840_mdk_usb_dongle
     shield: corne_dongle
