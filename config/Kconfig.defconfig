@@ -1,7 +1,4 @@
-if SHIELD_<KEYBOARD>_DONGLE
 
-config ZMK_KEYBOARD_NAME
-    default "<Keyboard> Dongle"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
