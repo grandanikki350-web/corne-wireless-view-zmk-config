@@ -87,6 +87,8 @@
         tolayer10 {
             bindings = <&to 10>;
             key-positions = <17 5>;
+            slow-release;
+            layers = <0>;
         };
 
         enter {
