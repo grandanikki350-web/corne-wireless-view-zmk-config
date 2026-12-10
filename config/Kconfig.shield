@@ -1,2 +1,2 @@
 config SHIELD_<keyboard>_DONGLE
-    def_bool $(shields_list_contains,<Corne2>_dongle)
+    def_bool $(shields_list_contains,<Keyboard>_dongle)
