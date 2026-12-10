@@ -42,20 +42,6 @@
             slow-release;
         };
 
-        command2layer {
-            bindings = <&kt RGUI>;
-            key-positions = <20 19>;
-            layers = <1>;
-            slow-release;
-        };
-
-        rshift2layer {
-            bindings = <&kt RSHFT>;
-            key-positions = <8 9>;
-            layers = <1>;
-            slow-release;
-        };
-
         space {
             bindings = <&kp SPACE>;
             key-positions = <16 15>;
