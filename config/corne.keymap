@@ -96,13 +96,6 @@
             layers = <0>;
         };
 
-        optionlayer2 {
-            bindings = <&kt LGUI>;
-            key-positions = <15 3>;
-            layers = <2>;
-            slow-release;
-        };
-
         rightlayerone {
             bindings = <&to 1>;
             key-positions = <21 20>;
