@@ -159,15 +159,6 @@
         };
     };
 
-    behaviors {
-        new_behavior2: new_behavior2 {
-            compatible = "zmk,behavior-tap-dance";
-            label = "NEW_BEHAVIOR2";
-            #binding-cells = <0>;
-            bindings = <&kp LC(LS(A))>, <&kp LC(LS(Q))>;
-        };
-    };
-
     keymap {
         compatible = "zmk,keymap";
 
@@ -257,10 +248,10 @@
 
         layer_7 {
             bindings = <
-&to 1           &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &mt (LC(LA(LS(K)))) LC(LS(K))  &to 6                &to 6              &kp RC(RS(K))      &kp RS(RG(A))      &kp RC(RS(Y))  &kp RC(RS(E))      &to 1
-&new_behavior2  &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))              &kp LC(LS(X))        &kp RC(RS(X))      &kp RC(RS(RG(P)))  &kp RC(RS(RG(U)))  &kp RC(RS(F))  &kp RC(RS(H))      &none
-&kp LC(LG(T))   &kp LC(LS(LG(K)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))                  &kp LC(LS(B))        &kp RC(RS(B))      &kp RS(RA(O))      &kp RS(RA(C))      &kp RS(RA(H))  &kp RC(RS(RG(K)))  &kp RC(RG(T))
-                                                  &to 0              &kp LC(LS(LG(N)))              &kp LC(LS(LG(G)))    &kp RC(RS(RG(G)))  &kp RC(RS(RG(N)))  &to 0
+&to 1          &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &mt (LC(LA(LS(K)))) LC(LS(K))  &to 6                &to 6              &kp RC(RS(K))      &kp RS(RG(A))      &kp RC(RS(Y))  &kp RC(RS(E))      &to 1
+&none          &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))              &kp LC(LS(X))        &kp RC(RS(X))      &kp RC(RS(RG(P)))  &kp RC(RS(RG(U)))  &kp RC(RS(F))  &kp RC(RS(H))      &none
+&kp LC(LG(T))  &kp LC(LS(LG(K)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))                  &kp LC(LS(B))        &kp RC(RS(B))      &kp RS(RA(O))      &kp RS(RA(C))      &kp RS(RA(H))  &kp RC(RS(RG(K)))  &kp RC(RG(T))
+                                                 &to 0              &kp LC(LS(LG(N)))              &kp LC(LS(LG(G)))    &kp RC(RS(RG(G)))  &kp RC(RS(RG(N)))  &to 0
             >;
         };
 
