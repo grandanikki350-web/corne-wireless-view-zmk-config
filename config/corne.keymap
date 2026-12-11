@@ -233,7 +233,7 @@
         layer_5 {
             bindings = <
 &kp LC(LS(G))  &kp LC(LS(I))  &kp LC(LEFT)       &kp LC(RIGHT)         &mt (LC(LS(T))) LA(LG(H))  &kp LS(LG(BACKSPACE))    &kp RS(RG(BACKSPACE))  &kp UP_ARROW                       &kp DOWN              &mt (RC(RS(T))) RA(RG(H))  &kp RC(RS(I))  &kp RC(RS(G))
-&kp LA(LS(Y))  &kp LS(LG(O))  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))     &kp LA(SLASH)              &kp LS(LG(T))            &kp RS(RG(T))          &kp RA(SLASH)                      &kp RA(RS(SLASH))     &kp RC(RA(RS(M)))          &kp RS(RG(O))  &kp RA(RS(Y))
+&kp LA(LS(Y))  &kp LS(LG(O))  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))     &kp LA(SLASH)              &kp LS(LG(L))            &kp RS(RG(T))          &kp RA(SLASH)                      &kp RA(RS(SLASH))     &kp RC(RA(RS(M)))          &kp RS(RG(O))  &kp RA(RS(Y))
 &kp LA(LS(D))  &to 0          &kp LS(LG(H))      &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)      &kp LC(LG(T))            &kp RG(ENTER)          &mt (RA(RG(S))) RG(RIGHT_BRACKET)  &kp RG(LEFT_BRACKET)  &kp RS(RG(H))              &to 0          &kp RA(RS(D))
                                                  &kp LEFT_ARROW        &kp RIGHT                  &kp LG(N0)               &kp RA(RET)            &kp RG(BACKSPACE)                  &to 0
             >;
