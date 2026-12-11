@@ -1,9 +1,0 @@
-include:
-  - board: nrf52840_mdk_usb_dongle
-    shield: corne_left
-  - board: nice_nano_v2
-    shield: corne_right
-  - board: nrf52840_mdk_usb_dongle
-    shield: settings_reset
-  - board: nice_nano_v2
-    shield: settings_reset
