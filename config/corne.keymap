@@ -109,6 +109,7 @@
             bindings = <&to 11>;
             key-positions = <16 13>;
             layers = <0>;
+            slow-release;
         };
     };
 
