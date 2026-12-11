@@ -232,10 +232,10 @@
 
         layer_5 {
             bindings = <
-&kp LC(LS(G))  &kp LC(LS(I))  &mt (LC(LS(T))) LA(LG(H))  &kp DOWN              &kp UP_ARROW           &kp LS(LG(BACKSPACE))    &kp RS(RG(BACKSPACE))  &kp UP_ARROW                       &kp DOWN              &mt (RC(RS(T))) RA(RG(H))  &kp RC(RS(I))  &kp RC(RS(G))
-&kp LA(LS(Y))  &kp LS(LG(O))  &kp LC(LA(LS(M)))          &kp LA(LS(SLASH))     &kp LA(SLASH)          &kp LS(LG(T))            &kp RS(RG(T))          &kp RA(SLASH)                      &kp RA(RS(SLASH))     &kp RC(RA(RS(M)))          &kp RS(RG(O))  &kp RA(RS(Y))
-&kp LA(LS(D))  &to 0          &kp LS(LG(H))              &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &kp LG(RET)              &kp RG(ENTER)          &mt (RA(RG(S))) RG(RIGHT_BRACKET)  &kp RG(LEFT_BRACKET)  &kp RS(RG(H))              &to 0          &kp RA(RS(D))
-                                                         &kp LEFT_ARROW        &kp RIGHT              &kp LG(N0)               &kp RA(RET)            &kp RG(BACKSPACE)                  &to 0
+&kp LC(LS(G))  &kp LC(LS(I))  &kp LC(LEFT)       &kp LC(RIGHT)         &mt (LC(LS(T))) LA(LG(H))  &kp LS(LG(BACKSPACE))    &kp RS(RG(BACKSPACE))  &kp UP_ARROW                       &kp DOWN              &mt (RC(RS(T))) RA(RG(H))  &kp RC(RS(I))  &kp RC(RS(G))
+&kp LA(LS(Y))  &kp LS(LG(O))  &kp LC(LA(LS(M)))  &kp LA(LS(SLASH))     &kp LA(SLASH)              &kp LS(LG(T))            &kp RS(RG(T))          &kp RA(SLASH)                      &kp RA(RS(SLASH))     &kp RC(RA(RS(M)))          &kp RS(RG(O))  &kp RA(RS(Y))
+&kp LA(LS(D))  &to 0          &kp LS(LG(H))      &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)      &kp LG(RET)              &kp RG(ENTER)          &mt (RA(RG(S))) RG(RIGHT_BRACKET)  &kp RG(LEFT_BRACKET)  &kp RS(RG(H))              &to 0          &kp RA(RS(D))
+                                                 &kp LEFT_ARROW        &kp RIGHT                  &kp LG(N0)               &kp RA(RET)            &kp RG(BACKSPACE)                  &to 0
             >;
         };
 
@@ -281,6 +281,15 @@
 &rgb_ug RGB_EFF                   &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))      &kp LC(LG(RIGHT))      &ext_power EP_OFF    &ext_power EP_OFF  &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))      &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))      &rgb_ug RGB_EFF
 &rgb_ug RGB_TOG                   &fullscreen           &kp LC(R)                 &kp LC(T)             &kp LC(F)              &sys_reset           &sys_reset         &kp RC(F)             &kp RC(T)              &kp RC(R)                 &fullscreen           &rgb_ug RGB_TOG
                                                                                   &to 0                 &bootloader            &soft_off            &soft_off          &bootloader           &to 0
+            >;
+        };
+
+        layer_11 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
             >;
         };
     };
