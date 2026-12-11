@@ -189,10 +189,10 @@
 
             display-name = "Lower";
             bindings = <
-&kp LA(C_MUTE)        &kp LC(LG(L))       &kp LC(LG(O))       &kp LC(LS(L))    &kp LC(LA(I))  &to 0                        &to 0                      &kp RG(RS(L))  &kp LC(LEFT)     &kp LC(RIGHT)       &kp RA(DOWN)  &kp RA(UP_ARROW)
-&msc SCRL_LEFT        &msc SCRL_RIGHT     &msc (MOVE_Y(-15))  &msc MOVE_Y(15)  &kp LC(LG(T))  &mt (LC(LA(H))) LC(LG(V))    &mt (RC(RA(H))) RC(RS(V))  &kp RC(RG(T))  &msc MOVE_Y(15)  &msc (MOVE_Y(-15))  &kp C_MUTE    &kp C_PLAY_PAUSE
-&kp LG(C_PLAY_PAUSE)  &kp LC(LG(PERIOD))  &kp LC(LG(SLASH))   &kp LC(LG(SQT))  &kp LC(LG(H))  &kp LC(LG(COMMA))            &kp RA(LEFT_ARROW)         &kp RA(RIGHT)  &kp RG(DOWN)     &kp RG(UP_ARROW)    &kp RG(LEFT)  &kp RG(RIGHT)
-                                                              &kp LC(LS(U))    &fullscreen    &mt ENTER SPACE              &mt ENTER SPACE            &fullscreen    &new_macro2
+&kp C_MUTE        &kp LC(LG(L))       &kp LC(LG(O))       &kp LC(LS(L))    &kp LC(LA(I))  &to 0                        &to 0                      &kp RG(RS(L))  &kp LC(LEFT)     &kp LC(RIGHT)       &kp RA(DOWN)  &kp RA(UP_ARROW)
+&msc SCRL_LEFT    &msc SCRL_RIGHT     &msc (MOVE_Y(-15))  &msc MOVE_Y(15)  &kp LC(LG(T))  &mt (LC(LA(H))) LC(LG(V))    &mt (RC(RA(H))) RC(RS(V))  &kp RC(RG(T))  &msc MOVE_Y(15)  &msc (MOVE_Y(-15))  &kp C_MUTE    &kp C_PLAY_PAUSE
+&kp C_PLAY_PAUSE  &kp LC(LG(PERIOD))  &kp LC(LG(SLASH))   &kp LC(LG(SQT))  &kp LC(LG(H))  &kp LC(LG(COMMA))            &kp RA(LEFT_ARROW)         &kp RA(RIGHT)  &kp RG(DOWN)     &kp RG(UP_ARROW)    &kp RG(LEFT)  &kp RG(RIGHT)
+                                                          &kp LC(LS(U))    &fullscreen    &mt ENTER SPACE              &mt ENTER SPACE            &fullscreen    &new_macro2
             >;
         };
 
