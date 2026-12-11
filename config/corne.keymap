@@ -107,7 +107,7 @@
 
         tolayer11 {
             bindings = <&to 11>;
-            key-positions = <16 13>;
+            key-positions = <16 17>;
             layers = <0>;
             slow-release;
         };
