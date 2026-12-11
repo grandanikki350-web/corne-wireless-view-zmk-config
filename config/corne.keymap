@@ -164,7 +164,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "NEW_BEHAVIOR2";
             #binding-cells = <0>;
-            bindings = <&kp LC(LS(A))>, <&kp LC(LS(Q))>, <&kp LC(LA(LS(K)))>;
+            bindings = <&kp LC(LS(A))>, <&kp LC(LS(Q))>;
         };
     };
 
