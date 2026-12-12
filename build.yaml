@@ -17,8 +17,8 @@
 # control, add individual board + shield combinations to
 # the `include` property, e.g:
 #
-# board: [ "nice_nano_v2" ]
-# shield: [ "corne_left", "corne_right" ]
+# board: [ "nice_nano_v2" , nrf52840_mdk_usb_dongle]
+# shield: [ "corne_dongle", "corne_right" ]
 # include:
 #   - board: bdn9_rev2
 #   - board: nice_nano_v2
