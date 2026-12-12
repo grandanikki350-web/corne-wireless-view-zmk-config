@@ -1,18 +1,4 @@
-# This file generates the GitHub Actions matrix
-# For simple board + shield combinations, add them
-# to the top level board and shield arrays, for more
-# control, add individual board + shield combinations to
-# the `include` property, e.g:
-#
-# board: [ "nice_nano_v2" ]
-# shield: [ "corne_left", "corne_right" ]
-# include:
-#   - board: bdn9_rev2
-#   - board: nice_nano_v2
-#     shield: reviung41
-#
---
--include:
+include:
   - board: nrf52840_mdk_usb_dongle
     shield: corne_dongle
     snippet: studio-rpc-usb-uart
@@ -20,10 +6,15 @@
 
   - board: nice_nano_v2
     shield: corne_right nice_view_adapter nice_view
-    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+    cmake-args: "-DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n"
     artifact-name: corne_right_peripheral
 
   - board: nice_nano_v2
     shield: settings_reset
     artifact-name: settings_reset_nice_nano
+
+  - board: nrf52840_mdk_usb_dongle
+    shield: settings_reset
+    artifact-name: settings_reset_dongle
+
 
